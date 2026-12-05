@@ -1,25 +1,26 @@
-#Python-related
+# Python
 __pycache__/
 *.py[cod]
 .env
 .venv/
 venv/
-env/
-*.ipynb_checkpoints
 
-#Jupyter Notebooks
-.ipynb_checkpoints
+# Jupyter
+.ipynb_checkpoints/
 
-#Data files
+# Datasets (download separately)
+data/
 *.csv
 *.tsv
+*.tsv000
+*.zip
 
-#Model files
-*.h5
-*.ckpt
+# Model weights and training outputs
 *.pt
+*.pth
+*.ckpt
+*.h5
 *.pkl
-
-# Logs
+*.safetensors
+output/
 logs/
-*.log
